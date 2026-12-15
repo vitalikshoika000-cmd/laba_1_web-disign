@@ -1,0 +1,29 @@
+.feedback__submit {
+  -ms-flex-item-align: start;
+  align-self: flex-start;
+  padding: 14px 36px;
+  border: 0;
+  border-radius: 4px;
+  background-color: #2f80ed;
+  font-family: inherit;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: #fff;
+  cursor: pointer;
+  -webkit-transition: opacity .3s ease, -webkit-box-shadow .3s ease;
+  -moz-transition: opacity .3s ease, -moz-box-shadow .3s ease;
+  -o-transition: opacity .3s ease, box-shadow .3s ease;
+  transition: opacity .3s ease, box-shadow .3s ease;
+}
+
+.feedback__submit:hover {
+  opacity: .8;
+}
+
+.feedback__submit:focus {
+  outline: 2px solid transparent;
+  -webkit-box-shadow: 0 0 0 3px rgba(47, 128, 237, .35);
+  -moz-box-shadow: 0 0 0 3px rgba(47, 128, 237, .35);
+  box-shadow: 0 0 0 3px rgba(47, 128, 237, .35);
+}

@@ -1,0 +1,12 @@
+.khan__book-pic {
+  width: 620px;
+  height: 608px;
+  margin-right: 48px;
+  display: block;
+  -ms-flex-negative: 0;
+  flex-shrink: 0;
+  -o-object-fit: cover;
+  object-fit: cover;
+  -o-object-position: top;
+  object-position: top;
+}

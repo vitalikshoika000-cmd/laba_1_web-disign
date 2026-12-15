@@ -1,0 +1,26 @@
+.feedback__input {
+  width: 100%;
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+  padding: 14px 16px;
+  border: 1px solid #1f1f1f;
+  border-radius: 4px;
+  background-color: #fff;
+  font-family: inherit;
+  font-size: 18px;
+  line-height: 1.4;
+  color: #1f1f1f;
+  -webkit-transition: border-color .3s ease, -webkit-box-shadow .3s ease;
+  -moz-transition: border-color .3s ease, -moz-box-shadow .3s ease;
+  -o-transition: border-color .3s ease, box-shadow .3s ease;
+  transition: border-color .3s ease, box-shadow .3s ease;
+}
+
+.feedback__input:focus {
+  border-color: #2f80ed;
+  outline: 2px solid transparent;
+  -webkit-box-shadow: 0 0 0 3px rgba(47, 128, 237, .25);
+  -moz-box-shadow: 0 0 0 3px rgba(47, 128, 237, .25);
+  box-shadow: 0 0 0 3px rgba(47, 128, 237, .25);
+}
